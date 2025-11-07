@@ -140,3 +140,4 @@ El diseño es minimalista y 100% responsivo, optimizado para dispositivos móvil
 
 Este proyecto fue desarrollado como solución para una tienda online de pastelería.
 
+# mipasteleria
