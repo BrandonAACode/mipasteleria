@@ -1,0 +1,29 @@
+
+Problema
+El cliente no cuenta con lugar presencial para poder vender sus productos, los cuales son una venta de pastelería y repostería.
+
+
+Solucion
+Quiero desarrollar una tienda online en donde el administrador pueda subir fotografias de los productos que vende a través de un catalogo y con pago online.
+
+El flujo de la aplicación será:
+- Login simulando cuenta google o redes sociales tales como facebook instagram o cuenta X.
+- Deberá contar con recuperar contraseña.
+- El login debe contar con poder ver la contraseña o ocultarla.
+- El login deberá contar con un máximo de caracteres permitidos para evitar un desbordamiento de buffer.
+- Deberá contar con un panel de administrador en donde podrá cambiar los productos, actualizar los precios de los productos.
+- Deberá contar con un panel de administrador para poder cambiar el estado de los pedidos realizados, tales como (Pendiente, Enviado y Entregado.)
+- Deberá contar con un catalogo de productos editable para el administrador.
+- Deberá contar con carrito de compra autoincrementable.
+- Los productos podran ser editables dentro de el carrito agregando más productos o eliminarlos.
+- Al agregar o eliminar productos del carrito de compra deberá realizar la suma o resta del precio total de los productos dentro del carrito.
+- Al momento de presionar el boton de ir a pagar en el carrito de compra deberá redirigir a la pagina de pago con su respectivo banco.
+- Deberá contar con opción de compra online con tarjeta de credito o debito.
+- Deberá contar con verificación de que la tarjeta de credito o debito es real y cuenta con saldo.
+- Deberá contar con la posibilidad de calificar los productos vendidos con estrellas de 1 a 5 estrellas.
+- Deberá contar con filtro para los productos, para que sea con busqueda por productos como por ejemplo (Galletas, Tortas, Pasteles individuales, Tartas, etc).
+
+
+Desarrolla una aplicacion html con bootstrap.
+js que realiza el problema y la Solucion.
+Que sea 100 % responsiva y con diseño minimalista como esta página web (https://ladanesapasteleria.cl/?srsltid=AfmBOooFaLAYxYKB2N8AmWSa8MXTY01ZHvixWeO9Xm8F3nkA7ORQU5V1)
